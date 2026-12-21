@@ -159,9 +159,9 @@ Nhóm `alpha/white` là trắng, `alpha/green` là `#009964`, `alpha/red` là `#
 | Kiểu trong Figma | Class CSS | Font | Cỡ / cao dòng (px) | Có trên màn |
 |---|---|---|---|---|
 | headline/32/bold.ag | `.kst-headline-32-bold` | Inter 700 | 32 / 44.8 |  |
-| headline/32/Exb.AG | `.kst-headline-32-exb` | Inter 400 | 32 / 44.8 |  |
+| headline/32/Exb.AG | `.kst-headline-32-exb` | Inter 800 | 32 / 44.8 |  |
 | headline/24/bold.ag | `.kst-headline-24-bold` | Inter 700 | 24 / 33.6 | ✓ |
-| headline/24/ExB.AG | `.kst-headline-24-exb` | Inter 400 | 24 / 33.6 | ✓ |
+| headline/24/ExB.AG | `.kst-headline-24-exb` | Inter 800 | 24 / 33.6 | ✓ |
 | headline/16/ExB.AG | `.kst-headline-16-exb` | Inter 800 | 16 / 22.4 | ✓ |
 | headline/16/bold.ag | `.kst-headline-16-bold` | Inter 700 | 16 / 22.4 | ✓ |
 | body/20px/bold.ag | `.kst-body-20-bold` | Inter 700 | 20 / 28 | ✓ |
@@ -198,7 +198,7 @@ Dùng với `background`, không dùng với `background-image`, vì hai gradien
 
 - **Chỉ có một mode.** Giao diện là nền tối, chưa có bộ màu cho nền sáng.
 - **`opacity/40%` đang có giá trị 20**, không phải 40. Token giữ đúng giá trị trong tệp (0.2). Nên sửa trong Figma rồi sửa lại ở đây.
-- **`headline/32/Exb` và `headline/24/ExB`** có tên ExtraBold nhưng trong tệp đang là Inter Regular (400). Token giữ theo tệp.
+- **`headline/32/Exb` và `headline/24/ExB`** lấy nét ExtraBold (800) theo bản Figma đang dùng. Bản tệp `.fig` xuất trước đó còn ghi Inter Regular (400).
 - **`body/16px/medium`** thực ra là Semi Bold (600).
 - **Tên giữ đúng như Figma, kể cả chỗ sai chính tả**, để tra hai bên khớp nhau: `nomal` và `nomral` (normal), `placehoder` (placeholder), `badget` (badge).
 - **Có hai bộ cùng tên "1. Color collection".** Bộ thứ hai chỉ có `white/100` (`#ffffff`), trùng `neutral/100`, nên không đưa vào đây.
