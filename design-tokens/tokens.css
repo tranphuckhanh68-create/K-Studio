@@ -1,0 +1,244 @@
+/* Tự sinh từ tokens.json bằng build.mjs. Đừng sửa tay. */
+:root {
+  /* palette */
+  --kst-neutral-100: #ffffff;
+  --kst-neutral-200: #d0d4d8;
+  --kst-neutral-300: #acb2b9;
+  --kst-neutral-400: #4a5768;
+  --kst-neutral-500: #323e4e;
+  --kst-neutral-600: #28323e;
+  --kst-neutral-700: #1d242d;
+  --kst-neutral-800: #171d24;
+  --kst-neutral-900: #12171c;
+  --kst-violet-100: #f0e9f6;
+  --kst-violet-200: #e8def2;
+  --kst-violet-300: #6425a7;
+  --kst-violet-400: #5a2196;
+  --kst-violet-500: #2d114b;
+  --kst-violet-600: #230d3a;
+  --kst-green-100: #d3ffed;
+  --kst-green-200: #4dffc1;
+  --kst-green-300: #00ffa6;
+  --kst-green-400: #00bf7c;
+  --kst-green-500: #009964;
+  --kst-green-600: #006642;
+  --kst-green-700: #004d32;
+  --kst-green-800: #003321;
+  --kst-green-900: #001a11;
+  --kst-yellow-100: #f6ffc7;
+  --kst-yellow-200: #e6ff59;
+  --kst-yellow-300: #d9ff00;
+  --kst-yellow-400: #b9d900;
+  --kst-yellow-500: #8da600;
+  --kst-yellow-600: #627300;
+  --kst-yellow-700: #364000;
+  --kst-yellow-800: #202600;
+  --kst-yellow-900: #161a00;
+  --kst-orange-100: #fff1e7;
+  --kst-orange-200: #ffd4b0;
+  --kst-orange-300: #ffad66;
+  --kst-orange-400: #ff7919;
+  --kst-orange-500: #d95e00;
+  --kst-orange-600: #a84400;
+  --kst-red-100: #ffd7de;
+  --kst-red-200: #ff3d5f;
+  --kst-red-300: #ff1941;
+  --kst-red-400: #da0026;
+  --kst-alpha-green-8: #00996414;
+  --kst-alpha-green-16: #00996429;
+  --kst-alpha-green-24: #0099643d;
+  --kst-alpha-green-32: #00996452;
+  --kst-alpha-green-40: #00996466;
+  --kst-alpha-green-48: #0099647a;
+  --kst-alpha-green-56: #0099648f;
+  --kst-alpha-green-62: #0099649e;
+  --kst-alpha-green-70: #009964b2;
+  --kst-alpha-green-78: #009964c7;
+  --kst-alpha-green-86: #009964db;
+  --kst-alpha-green-92: #009964eb;
+  --kst-alpha-red-8: #ff194114;
+  --kst-alpha-red-16: #ff194129;
+  --kst-alpha-red-24: #ff19413d;
+  --kst-alpha-red-32: #ff194152;
+  --kst-alpha-red-40: #ff194166;
+  --kst-alpha-red-48: #ff19417a;
+  --kst-alpha-red-56: #ff19418f;
+  --kst-alpha-red-62: #ff19419e;
+  --kst-alpha-red-70: #ff1941b2;
+  --kst-alpha-red-78: #ff1941c7;
+  --kst-alpha-red-86: #ff1941db;
+  --kst-alpha-red-92: #ff1941eb;
+  --kst-alpha-white-8: #ffffff14;
+  --kst-alpha-white-16: #ffffff29;
+  --kst-alpha-white-24: #ffffff3d;
+  --kst-alpha-white-32: #ffffff52;
+  --kst-alpha-white-40: #ffffff66;
+  --kst-alpha-white-48: #ffffff7a;
+  --kst-alpha-white-56: #ffffff8f;
+  --kst-alpha-white-62: #ffffff9e;
+  --kst-alpha-white-70: #ffffffb2;
+  --kst-alpha-white-78: #ffffffc7;
+  --kst-alpha-white-86: #ffffffdb;
+  --kst-alpha-white-92: #ffffffeb;
+
+  /* dimension */
+  --kst-border-1: var(--kst-root-1);
+  --kst-border-2: var(--kst-root-2);
+  --kst-corner-radius-4: var(--kst-root-4);
+  --kst-corner-radius-8: var(--kst-root-8);
+  --kst-corner-radius-12: var(--kst-root-12);
+  --kst-gap-margin-4: var(--kst-root-4);
+  --kst-gap-margin-8: var(--kst-root-8);
+  --kst-gap-margin-12: var(--kst-root-12);
+  --kst-gap-margin-16: var(--kst-root-16);
+  --kst-gap-margin-24: var(--kst-root-24);
+  --kst-gap-margin-32: var(--kst-root-32);
+  --kst-gap-margin-48: var(--kst-root-48);
+  --kst-gap-margin-64: var(--kst-root-64);
+  --kst-opacity-8: 0.08;
+  --kst-opacity-16: 0.16;
+  --kst-opacity-24: 0.24;
+  --kst-opacity-32: 0.32;
+  --kst-opacity-40: 0.2;
+  --kst-opacity-48: 0.48;
+  --kst-opacity-56: 0.56;
+  --kst-opacity-64: 0.64;
+  --kst-root-0: 0px;
+  --kst-root-1: 1px;
+  --kst-root-2: 2px;
+  --kst-root-4: 4px;
+  --kst-root-6: 6px;
+  --kst-root-8: 8px;
+  --kst-root-10: 10px;
+  --kst-root-12: 12px;
+  --kst-root-14: 14px;
+  --kst-root-16: 16px;
+  --kst-root-20: 20px;
+  --kst-root-24: 24px;
+  --kst-root-28: 28px;
+  --kst-root-32: 32px;
+  --kst-root-40: 40px;
+  --kst-root-48: 48px;
+  --kst-root-56: 56px;
+  --kst-root-64: 64px;
+
+  /* typography */
+  --kst-font-inter-font-family: Inter, sans-serif;
+  --kst-font-inter-fw-black-italic: 900;
+  --kst-font-inter-fw-bold: 700;
+  --kst-font-inter-fw-exb: 800;
+  --kst-font-inter-fw-regular: 400;
+  --kst-font-inter-fw-semibold: 600;
+  --kst-size-10: var(--kst-root-10);
+  --kst-size-12: var(--kst-root-12);
+  --kst-size-14: var(--kst-root-14);
+  --kst-size-16: var(--kst-root-16);
+  --kst-size-20: var(--kst-root-20);
+  --kst-size-24: var(--kst-root-24);
+  --kst-size-32: var(--kst-root-32);
+  --kst-size-48: var(--kst-root-48);
+
+  /* semantic */
+  --kst-badget-primary: var(--kst-yellow-300);
+  --kst-badget-second: var(--kst-green-400);
+  --kst-badget-tertiary: var(--kst-red-300);
+  --kst-border-neutral-primary: var(--kst-neutral-700);
+  --kst-border-neutral-second: var(--kst-neutral-300);
+  --kst-border-primary-primary: var(--kst-green-400);
+  --kst-border-primary-second: var(--kst-green-300);
+  --kst-icons-neutral-primary: var(--kst-neutral-100);
+  --kst-icons-neutral-second: var(--kst-neutral-300);
+  --kst-icons-neutral-tertiary: var(--kst-neutral-900);
+  --kst-icons-state-error: var(--kst-red-300);
+  --kst-icons-state-success: var(--kst-green-300);
+  --kst-icons-state-warning: var(--kst-orange-400);
+  --kst-surface-color-primary-primary: var(--kst-neutral-900);
+  --kst-surface-color-primary-secondary: var(--kst-neutral-800);
+  --kst-surface-color-primary-tertiary: var(--kst-neutral-700);
+  --kst-surface-color-second-primary: var(--kst-yellow-300);
+  --kst-surface-color-second-secondary: var(--kst-green-400);
+  --kst-surface-color-second-tertiary: var(--kst-neutral-100);
+  --kst-text-brand-nomal: var(--kst-yellow-300);
+  --kst-text-brand-primary: var(--kst-green-300);
+  --kst-text-neutral-h1: var(--kst-neutral-100);
+  --kst-text-neutral-h2: var(--kst-neutral-300);
+  --kst-text-neutral-h3: var(--kst-neutral-900);
+  --kst-text-state-error: var(--kst-red-300);
+  --kst-text-state-success: var(--kst-text-brand-primary);
+  --kst-text-state-warning: var(--kst-orange-400);
+
+  /* component */
+  --kst-button-alpha-green-bg-active: var(--kst-alpha-green-32);
+  --kst-button-alpha-green-bg-normal: var(--kst-alpha-white-16);
+  --kst-button-alpha-green-icon-hover: var(--kst-alpha-green-16);
+  --kst-button-alpha-red-bg-active: var(--kst-alpha-red-40);
+  --kst-button-alpha-red-bg-hover: var(--kst-alpha-red-32);
+  --kst-button-alpha-red-bg-normal: var(--kst-alpha-red-24);
+  --kst-button-alpha-red-icon-normal: var(--kst-red-300);
+  --kst-button-primary-bg-active: var(--kst-green-400);
+  --kst-button-primary-bg-hover: var(--kst-green-100);
+  --kst-button-primary-bg-inactive: var(--kst-neutral-400);
+  --kst-button-primary-bg-normal: var(--kst-green-100);
+  --kst-button-primary-border-active: var(--kst-green-200);
+  --kst-button-primary-icon-hover: var(--kst-green-500);
+  --kst-button-primary-text-hover: var(--kst-green-500);
+  --kst-button-primary-text-inactive: var(--kst-neutral-100);
+  --kst-button-primary-text-nomal: var(--kst-neutral-900);
+  --kst-button-second-bg-active: var(--kst-green-400);
+  --kst-button-second-bg-hover: var(--kst-green-100);
+  --kst-button-second-bg-inactive: var(--kst-neutral-400);
+  --kst-button-second-bg-normal: var(--kst-green-300);
+  --kst-button-second-border-active: var(--kst-green-200);
+  --kst-button-second-text-hover: var(--kst-green-500);
+  --kst-button-second-text-inactive: var(--kst-neutral-100);
+  --kst-button-second-text-nomal: var(--kst-neutral-900);
+  --kst-button-tertiary-bg-active: var(--kst-yellow-500);
+  --kst-button-tertiary-bg-hover: var(--kst-yellow-100);
+  --kst-button-tertiary-bg-inactive: var(--kst-neutral-400);
+  --kst-button-tertiary-bg-normal: var(--kst-yellow-300);
+  --kst-button-tertiary-border-active: var(--kst-yellow-200);
+  --kst-button-tertiary-text-hover: var(--kst-yellow-600);
+  --kst-button-tertiary-text-inactive: var(--kst-neutral-100);
+  --kst-button-tertiary-text-nomal: var(--kst-neutral-900);
+  --kst-dropdown-bg-focus: var(--kst-alpha-white-24);
+  --kst-dropdown-bg-normal: var(--kst-alpha-white-8);
+  --kst-dropdown-placeholder: var(--kst-text-neutral-h2);
+  --kst-dropdown-text-error: var(--kst-text-state-error);
+  --kst-dropdown-text-focus: var(--kst-text-neutral-h1);
+  --kst-input-bg-focus: var(--kst-alpha-white-24);
+  --kst-input-bg-normal: var(--kst-alpha-white-8);
+  --kst-input-border-focus: var(--kst-border-primary-primary);
+  --kst-input-placehoder-nomral: var(--kst-text-neutral-h2);
+  --kst-input-text-error: var(--kst-text-state-error);
+  --kst-input-text-nomral: var(--kst-text-neutral-h1);
+
+  /* gradient */
+  --kst-gradient-button-normal: linear-gradient(92deg, #d3ffed00 -2.6%, #ffffff 28.2%, #d3ffed00 63.7%), #d3ffed;
+  --kst-gradient-button-active: linear-gradient(92deg, #d3ffed00 13.1%, #ffffffe5 32.7%, #d3ffed00 78.4%), #00ffa6;
+  --kst-gradient-border-primary: linear-gradient(216deg, #12d4911f -4.3%, #3a4ba02d 35.4%, #a7ff4e3d 62.7%, #4ef9ff3d 79.1%);
+}
+
+/* text-style */
+.kst-headline-16-exb { font: 800 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-headline-16-bold { font: 700 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-headline-24-bold { font: 700 24px/33.6px Inter, sans-serif; letter-spacing: 0px; }
+.kst-headline-24-exb { font: 400 24px/33.6px Inter, sans-serif; letter-spacing: 0px; }
+.kst-headline-32-bold { font: 700 32px/44.8px Inter, sans-serif; letter-spacing: 0px; }
+.kst-headline-32-exb { font: 400 32px/44.8px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-20-bold { font: 700 20px/28px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-20-regular { font: 400 20px/28px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-16-bold { font: 700 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-16-medium { font: 600 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-16-regular { font: 400 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-14-bold { font: 700 14px/19.6px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-14-semi { font: 600 14px/19.6px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-14-regular { font: 400 14px/19.6px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-12-bold { font: 700 12px/16.8px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-12-semi { font: 600 12px/16.8px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-12-regular { font: 400 12px/16.8px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-10-bold { font: 700 10px/14px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-10-semi { font: 600 10px/14px Inter, sans-serif; letter-spacing: 0px; }
+.kst-body-10-regular { font: 400 10px/14px Inter, sans-serif; letter-spacing: 0px; }
+.kst-token-cta-20 { font: 700 20px/28px Inter, sans-serif; letter-spacing: 0px; }
+.kst-token-cta-16 { font: 700 16px/22.4px Inter, sans-serif; letter-spacing: 0px; }
+.kst-token-cta-14 { font: 700 14px/19.6px Inter, sans-serif; letter-spacing: 0px; }
